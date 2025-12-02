@@ -1,0 +1,16 @@
+<%= form_with url: chat_path do |f| %>
+  <%= f.hidden_field :chat_history, value: @chat_history %>
+  <%= f.text_area :current_chat,
+                  style: 'font-size: 1.2em; font-weight: 600; width: 400px; height: 200px;',
+                  value: @current_chat %>
+
+  <p>
+    <strong>
+      <%= @answer %>
+    </strong>
+  </p>
+
+  <p>
+    <%= f.submit 'enviar' %>
+  </p>
+<% end %>
