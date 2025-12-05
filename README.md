@@ -1,24 +1,18 @@
-# README
+## PUTS DEV - Ruby on Rails com AI (LLM)
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+<p>
+Puts dev, Tentando dar seus primeiros passos com AI e Rails?
+</p>
 
-Things you may want to cover:
+<p>
+Nesse vídeos vamos integrar localmente(sem custos) uma LLM como chat em um projeto rails.
+</p>
 
-* Ruby version
+<p>
+A ideia aqui é simplificar bem para abrir as portas dos seus projetos para utilização de inteligencia artifical, no caso especificamente LLM
+</p>
 
-* System dependencies
-
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+<p>
+Youtube:
+https://youtu.be/Vi4LfOpQMi4
+</p>
