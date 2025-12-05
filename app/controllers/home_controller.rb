@@ -6,7 +6,7 @@ class HomeController < ApplicationController
     @chat_history = params[:chat_history]
     @current_chat = params[:current_chat]
 
-    @answer = 'uma resposta da ia'
+    @answer = ChatService.call(chat_history: @chat_history, current_chat: @current_chat)
 
     @chat_history = "#{@chat_history} \n #{@current_chat}"
   end
